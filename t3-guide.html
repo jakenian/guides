@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手机语音指挥 AI 写代码 部署教程</title>
+<style>body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.75;color:#222}h1{font-size:26px;text-align:center}h2{font-size:20px;margin-top:36px;border-left:4px solid #f5a623;padding-left:10px}.sub{text-align:center;color:#666}li{margin:6px 0}code{background:#f2f2f2;padding:2px 6px;border-radius:4px;font-size:14px}</style></head>
+<body>
+<h1>手机语音指挥 AI 写代码 部署教程</h1>
+<p class="sub">人在外面动嘴，家里电脑的 AI 自己干活</p>
+<h2>先说清三件事</h2>
+<ul>
+<li>这套系统由三部分组成：电脑上的 AI 编程助手（Claude Code / Codex）负责干活，t3code 负责遥控，手机 App 负责语音下指令和听汇报。</li>
+<li>AI 订阅是你自己的（Claude Pro/Max 或 ChatGPT 订阅），本教程不含账号、不卖额度。</li>
+<li>电脑必须开机联网、不能睡眠；合盖等于睡眠，手机会连不上。</li>
+</ul>
+<h2>准备工作</h2>
+<ul>
+<li>一台 Mac 或 Windows 电脑，已装好并登录 Claude Code 或 Codex。</li>
+<li>一部 iPhone（语音功能需 iOS 26 以上）或安卓手机（12 以上）。</li>
+<li>全程约 20 分钟。</li>
+</ul>
+<h2>第一步：电脑装 t3code</h2>
+<ol>
+<li>Mac：终端运行 <code>brew install --cask t3-code</code>；Windows：运行 <code>winget install T3Tools.T3Code</code>。也可以到 t3.codes 下载桌面版。</li>
+<li>打开 t3code，确认它识别到你已登录的 Claude Code / Codex。</li>
+<li>新建一个任务试发一句话，AI 能回复说明电脑端通了。</li>
+</ol>
+<h2>第二步：开启远程连接</h2>
+<ol>
+<li>在 t3code 设置里开启 T3 Connect，用邮箱注册/登录账号（免费，可连 3 台电脑）。</li>
+<li>手机 App Store / 应用商店下载 T3 Code，登录同一账号。</li>
+<li>手机上选中你的电脑，看到任务列表即配对成功。</li>
+<li>不想用官方中继的，也可以用 Tailscale 组网连接。</li>
+</ol>
+<h2>第三步：语音下指令</h2>
+<ol>
+<li>手机打开任务，点麦克风按钮，按住说话，说完松开。</li>
+<li>语音会转成文字，确认无误再点发送——说错了改一下再发，不会直接执行。</li>
+<li>AI 干活中途需要执行命令/改文件时，手机会弹审批，点同意它才继续。</li>
+<li>干完点回复旁的朗读按钮，听语音汇报；代码改动可以在手机上看 diff，满意再合并。</li>
+</ol>
+<h2>电脑防睡眠设置</h2>
+<ul>
+<li>Mac：系统设置 → 电池 → 选项，打开「接通电源时防止自动睡眠」；屏幕可以自动关闭。</li>
+<li>Windows：设置 → 系统 → 电源，把接通电源时的睡眠设为「从不」。</li>
+<li>笔记本合盖等于睡眠，要合盖用需插电源+外接显示器，或用防睡眠软件（注意散热）。</li>
+</ul>
+<h2>常见问题</h2>
+<ul>
+<li>手机连不上：先确认电脑开机、t3code 在运行、没睡眠；再确认两边登录同一账号。</li>
+<li>语音转文字不准：在设置里加自定义词典，把项目名、常用术语填进去。</li>
+<li>AI 不干活：确认 Claude Code / Codex 在电脑上能单独正常使用，订阅没过期。</li>
+</ul>
+<h2>售后</h2>
+<p>部署卡住的，私聊发我电脑系统、手机型号和卡住的截图，我指导你完成。确认装不了的，全额退款。</p>
+</body></html>
